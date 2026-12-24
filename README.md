@@ -49,7 +49,7 @@ into a spec sheet or a design-system file in one click.
 | Extension | Chrome Manifest V3, TypeScript, React, Vite |
 | Accounts & billing | Supabase (Auth, Postgres with row-level security) |
 | Website | Next.js, Tailwind CSS, hosted on Vercel |
-| Tooling | MCP server for account administration |
+| Tooling | MCP server for the legacy Firebase accounts |
 
 ## Screenshots
 
